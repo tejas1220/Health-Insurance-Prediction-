@@ -74,16 +74,12 @@ It is used in this project to predict medical insurance charges based on individ
 🏥 Health-Insurance-Prediction/
 │
 ├── 📓 Health_Insurance_Prediction.ipynb
-│   └── Data Analysis, EDA & Model Training
 │
 ├── 📊 Health_Insurance.csv
-│   └── Dataset
 │
 ├── 🌐 Health_Insurance_app.py
-│   └── Streamlit Web Application
 │
 └── 📄 README.md
-    └── Project Documentation
 
 
 ## 👨‍💻 Author
