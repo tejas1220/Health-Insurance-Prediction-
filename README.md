@@ -157,7 +157,3 @@ Health-Insurance-Prediction/
 Python | Machine Learning | Data Science | Pandas | NumPy | Matplotlib | Seaborn | Scikit-learn | Streamlit
 
 
-
----
-
-⭐ **If you find this project useful, consider giving this repository a star!**
